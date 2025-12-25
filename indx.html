@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Voting System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🗳️ Online Voting System</h1>
+
+    <div id="loginBox">
+        <input type="text" id="voterId" placeholder="Enter Voter ID">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <div id="voteBox" class="hidden">
+        <h2>Vote for Your Candidate</h2>
+        <button onclick="vote('Candidate A')">Candidate A</button>
+        <button onclick="vote('Candidate B')">Candidate B</button>
+        <button onclick="vote('Candidate C')">Candidate C</button>
+    </div>
+
+    <div id="message"></div>
+
+    <div class="results">
+        <h2>Results</h2>
+        <p>Candidate A: <span id="A">0</span></p>
+        <p>Candidate B: <span id="B">0</span></p>
+        <p>Candidate C: <span id="C">0</span></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
